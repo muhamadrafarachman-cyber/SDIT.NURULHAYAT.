@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDIT Nurul Hayat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #14d3d3, #083131);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- NAVBAR -->
+    <nav class="w-full px-8 py-4 flex justify-between items-center bg-transparent">
+        <div class="flex items-center gap-3">
+            <img src="images.png" class="w-10 h-10 rounded-full">
+            <h1 class="text-xl font-bold">SDIT NURUL HAYAT</h1>
+        </div>
+
+        <ul class="flex gap-8 text-white font-medium">
+            <li><a href="index.html" class="hover:text-gray-300">Home</a></li>
+
+             <!-- Dropdown -->
+            <li class="relative group cursor-pointer">
+                <li><a href="profil.html" class="hover:text-gray-300">Profil</a></li>
+              <li><a href="foto guru.html" class="hover:text-gray-300">Guru</a></li>
+            <li><a href="galery.html" class="hover:text-gray-300">Galeri</a></li>
+            <li><a href="eskul.html" class="hover:text-gray-300">Ekstrakurikuler</a></li>
+            <li><a href="#" class="hover:text-gray-300">Hubungi Kami</a></li>
+        </ul>
+    </nav>
+
+
+
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Kegiatan SDIT</title>
+
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background: linear-gradient(120deg, #0ac0c6, #0f6ea0);
+        color: white;
+    }
+
+    h2 {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    .gallery-container {
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 20px;
+    }
+
+    .gallery-card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+        backdrop-filter: blur(8px);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+    }
+
+    .gallery-card img {
+        width: 100%;
+        height: 330px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        border-bottom: 3px solid rgba(255,255,255,0.2);
+    }
+
+    .gallery-card:hover img {
+        transform: scale(1.05);
+    }
+
+    .caption {
+        padding: 12px 15px;
+        font-size: 15px;
+        font-weight: 500;
+        text-align: center;
+        background: rgba(255,255,255,0.15);
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    @media (max-width: 480px) {
+        .gallery-card img {
+            height: 260px;
+        }
+        h2 {
+            font-size: 26px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<h2>Seragam Sekolah</h2>
+
+<div class="gallery-container">
+
+    <div class="gallery-card">
+        <img src="seragam senin.jpeg" alt="Seragam senin">
+        <div class="caption">monday</div>
+    </div>
+
+    <div class="gallery-card">
+        <img src="seragam selasa.jpeg" alt="Seragam selasa">
+        <div class="caption">Tuesday</div>
+    </div>
+
+    <div class="gallery-card">
+        <img src="seragam rabu.jpeg" alt="Seragam rabu">
+        <div class="caption">Wednesday</div>
+    </div>
+
+    <div class="gallery-card">
+        <img src="seragam kamis.jpeg" alt="Seragam kamis">
+        <div class="caption">Thursday</div>
+    </div>
+
+    <div class="gallery-card">
+        <img src="seragam jumat.jpeg" alt="Seragam jum'at">
+        <div class="caption">Friday</div>
+    </div>
+</div>
+</div>
+</body>
+</html>
+
+
+
